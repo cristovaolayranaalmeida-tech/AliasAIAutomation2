@@ -1,0 +1,284 @@
+
+body {
+    background-color: rgb(255, 255, 255);
+    height: 1400px;
+    width: 1440px;
+}
+.container {
+    background-color: rgb(255, 255, 255);
+    width: 1570px;
+    height: 100px;
+    box-shadow: 0px 3px 5px grey;
+    position: fixed;
+    top: 10px;
+    backdrop-filter: blur(7px);
+    right: 0px;
+    left: 0px;
+}
+.Logo {
+    background-color: black;
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    position: fixed;
+    left: 130px;
+    top: 30px;
+}
+.Logo-2 {
+    background-color: rgb(0, 0, 0);
+    height: 30px;
+    width: 30px;
+    border-radius: 10px;
+    position: fixed;
+    top: 25px;
+    left: 120px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: white;
+}
+.name {
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    position: fixed;
+    left: 200px;
+    top: 8px;
+    font-size: 40px;
+}
+.mini {
+    color: rgb(5, 5, 5);
+    font-size: 12px;
+    position: fixed;
+    left: 200px;
+    top: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+.desc {
+    color: rgb(66, 66, 66);
+    font-size: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    position: absolute;
+    top: 330px;
+    left: 250px;
+    width: 800px;
+    font-weight: normal;
+}
+.Highlighted {
+    color: white;
+    background-color:rgb(178, 26, 26);
+    font-family: sans-serif;
+    font: bold;
+    font-size: 50px;
+    width: 620px; 
+    position: absolute;
+    left: 250px;
+    top: 150px;
+    padding-left: 10px;
+}
+.Intro1 {
+    color: rgb(49, 49, 49);
+    font-size: 50px;
+    font-family: sans-serif;
+    font: bolder;
+    position: absolute;
+    left: 250px;
+    top: 220px;
+}
+.Intro2 {
+    color: rgb(49, 49, 49);
+    font-size: 50px;
+    font-family: sans-serif;
+    font: bolder;
+    position: absolute;
+    left: 475px;
+    top: 220px;
+}
+.About-us {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    position: fixed;
+    left: 500px;
+    bottom: 620px;
+    top: 40px;
+
+}
+.About-us:hover {
+    transition: 0.3s;
+    color: rgb(178, 26, 26);
+}
+.Contact-us {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    position: fixed;
+    bottom: 620px;
+    left: 700px;
+    top: 40px;
+}
+.Contact-us:hover {
+    transition: 0.3s;
+    color: rgb(178, 26, 26);
+}
+.Work-w-us {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    position: fixed;
+    bottom: 620px;
+    left: 900px;
+    top: 40px;
+}
+.Work-w-us:hover {
+    transition: 0.3s;
+    color: rgb(178, 26, 26);
+}
+.call {
+    color: rgb(255, 255, 255);
+    border-style: none;
+    background-color: rgb(178, 26, 26);
+    font-size: 25px;
+    font-weight: bolder;
+    text-decoration: none;
+    position: fixed;
+    padding: 10px;
+    left: 1130px;
+    font-family: sans-serif ;
+    top: 35px;
+    transition: all 0.5s ease-in-out;
+}
+.call:hover {
+    transform: 0.5s;
+    color: rgb(178, 26, 26);
+    background-color: white;
+    border-style: outset;
+    border-width: 1px;
+    border-color: black;
+    left: 1130px;
+    top: 35px;
+}
+.Service {
+    color: rgb(255, 255, 255);
+    border-style: none;
+    background-color: rgb(0, 0, 0);
+    font-size: 25px;
+    font-weight: bolder;
+    text-decoration: none;
+    position: fixed;
+    padding: 10px;
+    left: 1300px;
+    font-family: sans-serif ;
+    top: 35px;
+    transition: all 0.5s ease-in-out;
+}
+.Service:hover {
+    transform: 0.5s;
+    color: rgb(0, 0, 0);
+    background-color: white;
+    border-style: outset;
+    border-width: 1px;
+    border-color: black;
+    left: 1300px;
+    top: 35px;
+}
+.container2 {
+    background-color: rgb(68, 68, 68);
+    height: 500px;
+    width: 1570px;
+    right: 0px;
+    left: 0px;
+    position: absolute;
+    top: 1000px;
+    border-style: none;
+}
+.logo3 {
+    background-color: rgb(81, 81, 81);
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+    position: absolute;
+    left: 430px;
+    top: 1200px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: white;
+}
+.logo4 {
+    background-color: rgb(81, 81, 81);
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+    position: absolute;
+    top: 1190px;
+    left: 400px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: white;
+}
+.name2 {
+    color: rgb(255, 255, 255);
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    left: 560px;
+    top: 1200px;
+    font-size: 40px;
+}
+.No {
+    color: rgb(255, 255, 255);
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    left: 750px;
+    top: 1200px;
+    font-size: 20px;
+}
+.email {
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    left: 750px;
+    top: 1250px;
+    font-size: 20px;
+}
+.Zapier {
+    width: 550px;
+    height: 300px;
+    position: absolute;
+    top: 570px;
+    left: 480px;
+}
+.automations {
+    color: rgb(27, 27, 27);
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: normal;
+    position: absolute;
+    top: 600px;
+    left: 625px;
+}
+.Gmail-logo {
+    height: 90px;
+    width: 90px;
+    position: absolute;
+    top: 400px;
+    left: 1150px;
+    rotate: 30deg;
+}
+.Zapier-logo {
+    height: 90px;
+    width: 90px;
+    position: absolute;
+    top: 250px;
+    left: 1300px;
+    rotate: -30deg;
+}
+.chatbot {
+    height: 90px;
+    width: 90px;
+    position: absolute;
+    left: 110px;
+    top: 258px;
+    rotate: -35deg;
+}
